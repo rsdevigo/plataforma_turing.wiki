@@ -1,0 +1,1 @@
+Início dos protótipos do layout do aplicativo de baixa, média e alta fidelidade.
