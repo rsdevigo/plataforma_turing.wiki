@@ -1,0 +1,1 @@
+Após discussão foi decidido  substituir a ideia do sistema de avaliação dos profissionais de saúde e aderir o TCC de Gabriel Borges e Lucas Hein, um sistema que gerencia as vagas de estágio do IFMS Dourados com base em uma matriz de habilidades e competências.
