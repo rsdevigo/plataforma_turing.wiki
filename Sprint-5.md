@@ -1,0 +1,1 @@
+Determinado as tarefas que deveriam ser feitas e quais requisitos o aplicativo atenderia, em seguida foi feito o planning poker que “conduz o time a encontrar métricas que funcionem para todos e a construir o escopo do que será feito na próxima fase de desenvolvimento de maneira colaborativa” (TOOLS, 2016).
