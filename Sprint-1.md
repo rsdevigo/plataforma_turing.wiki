@@ -1,0 +1,1 @@
+Foi feito uma listagem de possibilidades para o tema que o produto atenderia. Nesta listagem estavam: aplicativo para saber onde encontrar médicos da área desejada e um para avaliar os profissionais  da saúde. Em seguida decidimos o app de avaliação e apresentado para a sala.
